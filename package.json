@@ -1,0 +1,29 @@
+{
+  "name": "-task-quality-gates.-automations-tools",
+  "version": "1.0.0",
+  "description": "1. Set up Prettier and configure it 2. Set up EsLint and configure it 3. Add both scripts to package.json to run linters 4. Run both linters on new CI job (place this job before jobs with UI and API tests)",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AksanaBond/-Task-Quality-Gates.-Automations-tools.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AksanaBond/-Task-Quality-Gates.-Automations-tools/issues"
+  },
+  "homepage": "https://github.com/AksanaBond/-Task-Quality-Gates.-Automations-tools#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.7.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.6",
+    "globals": "^17.7.0",
+    "prettier": "3.9.6"
+  }
+}
